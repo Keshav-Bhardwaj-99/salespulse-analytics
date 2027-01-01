@@ -1,0 +1,21 @@
+# ==========================================
+# SalesPulse Project - Python Dependencies
+# Install karne ke liye terminal mein run karo:
+# pip install -r requirements.txt
+# ==========================================
+
+# Data manipulation aur CSV read/write ke liye
+pandas==2.2.2
+
+# PostgreSQL se connect karne ke liye hota h
+sqlalchemy==2.0.30
+
+# PostgreSQL ka Python driver h
+psycopg2-binary==2.9.9
+
+#Dummy realistic Indian data generate karne ke liye
+faker==25.2.0
+
+fastapi==0.111.0
+uvicorn==0.30.1
+python-dotenv==1.0.1
